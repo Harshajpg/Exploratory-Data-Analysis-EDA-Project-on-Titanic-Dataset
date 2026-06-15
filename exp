@@ -1,0 +1,106 @@
+ Exploratory Data Analysis (EDA) Project on Titanic Dataset
+
+Introduction
+
+Exploratory Data Analysis (EDA) is an essential step in the data analysis process that helps in understanding the structure, characteristics, and patterns within a dataset. It involves using statistical summaries and visualization techniques to uncover hidden trends, detect anomalies, identify relationships among variables, and generate insights that can support decision-making. This project focuses on performing EDA on a sample Titanic dataset containing passenger information such as passenger class, gender, age, fare, and survival status.
+
+ Objective
+
+The primary objective of this project is to analyze the Titanic dataset and identify the key factors that influenced passenger survival. The project aims to:
+
+* Understand the structure and characteristics of the dataset.
+* Generate statistical summaries of numerical features.
+* Identify missing values and assess data quality.
+* Explore relationships between variables using visualizations.
+* Determine factors that significantly influenced passenger survival.
+* Develop analytical and data interpretation skills.
+
+Dataset Description
+
+The dataset contains information about passengers aboard the Titanic. The attributes included in the analysis are:
+
+* PassengerID: Unique identification number of each passenger.
+* Survived: Indicates whether the passenger survived (1) or not (0).
+* Pclass: Passenger class (1 = First Class, 2 = Second Class, 3 = Third Class).
+* Gender: Gender of the passenger.
+* Age: Age of the passenger in years.
+* Fare: Ticket fare paid by the passenger.
+
+These features provide valuable information for understanding passenger demographics and survival outcomes.
+
+Methodology
+
+The analysis was conducted using Python and popular data science libraries such as Pandas, Matplotlib, and Seaborn. The following steps were performed:
+
+Data Loading
+
+The dataset was loaded into a Pandas DataFrame for efficient data manipulation and analysis.
+
+Data Inspection
+
+The first few records of the dataset were examined to understand the available features and their values.
+
+Statistical Summary
+
+Descriptive statistics such as mean, median, minimum, maximum, and standard deviation were calculated to summarize the numerical variables.
+
+Missing Value Analysis
+
+The dataset was checked for missing values to ensure data quality and consistency.
+
+Correlation Analysis
+
+A correlation matrix and heatmap were created to measure the strength of relationships among numerical variables.
+
+Data Visualization
+
+Several visualizations were generated to identify patterns and trends:
+
+* Survival Distribution Plot
+* Gender vs Survival Plot
+* Passenger Class vs Survival Plot
+* Age Distribution Histogram
+* Fare Distribution Histogram
+* Correlation Heatmap
+
+Results and Findings
+
+Survival Distribution
+
+The survival distribution analysis showed that a significant portion of passengers survived the disaster. The count plot provided a clear comparison between survivors and non-survivors.
+
+Gender and Survival
+
+The gender-based analysis revealed that female passengers had a considerably higher survival rate than male passengers. This suggests that evacuation priorities may have favored women during the disaster.
+
+Passenger Class and Survival
+
+Passengers traveling in First Class had the highest survival rate, followed by Second Class passengers. Third Class passengers experienced the lowest survival rate. This indicates that socioeconomic status and access to resources played an important role in survival outcomes.
+
+Age Distribution
+
+The age distribution analysis showed that most passengers were adults between 20 and 40 years of age. The histogram illustrated the spread and concentration of passenger ages.
+
+Fare Distribution
+
+The fare distribution was positively skewed, indicating that a small number of passengers paid significantly higher fares. Higher fare values were generally associated with passengers traveling in higher classes.
+
+Correlation Analysis
+
+The correlation heatmap demonstrated relationships among survival status, passenger class, age, and fare. Passenger class and fare exhibited noticeable influence on survival outcomes. Fare showed a positive relationship with survival, while lower passenger class numbers (higher class status) were associated with higher survival rates.
+
+Tools and Technologies Used
+
+* Python
+* Pandas
+* Matplotlib
+* Seaborn
+* Jupyter Notebook / VS Code
+
+Expected Outcome
+
+The project successfully demonstrates the use of Exploratory Data Analysis techniques to understand a dataset and derive meaningful insights. By analyzing passenger demographics and survival information, the project highlights how statistical methods and visualizations can reveal important patterns in data. The project also strengthens skills in data cleaning, statistical analysis, visualization, and analytical thinking.
+
+Conclusion
+
+Exploratory Data Analysis is a crucial step in any data science project because it helps transform raw data into meaningful information. Through the analysis of the Titanic dataset, several important insights were discovered. Gender, passenger class, and fare were identified as significant factors influencing passenger survival. Female passengers and First Class travelers had a higher likelihood of survival compared to others. The project demonstrates how EDA techniques can be applied to uncover hidden trends, support decision-making, and improve understanding of real-world datasets. Overall, this project provides practical experience in data exploration and serves as a foundation for more advanced predictive analytics and machine learning applications.
